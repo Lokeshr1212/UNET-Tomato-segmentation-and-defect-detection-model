@@ -171,7 +171,7 @@ CPU inference works out of the box.  `device="auto"` (the default) selects CPU
 when CUDA is unavailable.
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
+from segmentation import TomatoSegmenter
 
 model = TomatoSegmenter(device="cpu")
 mask = model.predict("path/to/tomato.jpg")
@@ -187,7 +187,7 @@ Run Python from the repository root so that the `segmentation` and
 Use `device="cuda"` to place the model and input tensor on the GPU:
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
+from segmentation import TomatoSegmenter
 
 model = TomatoSegmenter(device="cuda")
 mask = model.predict("path/to/tomato.jpg")
@@ -205,7 +205,7 @@ implemented but not hardware-verified there.  See `MODEL_REPORT.md`.
 ### Segmentation
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
+from segmentation import TomatoSegmenter
 
 segmenter = TomatoSegmenter()  # CPU or CUDA automatically
 
@@ -222,7 +222,7 @@ mask, probabilities = segmenter.predict(
 ### Defect detection
 
 ```python
-from defect_detection.src.inference import TomatoDefectDetector
+from defect_detection import TomatoDefectDetector
 
 detector = TomatoDefectDetector()
 
@@ -236,8 +236,8 @@ mask, probabilities = detector.predict(
 ### Combined pipeline
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
-from defect_detection.src.inference import TomatoDefectDetector
+from segmentation import TomatoSegmenter
+from defect_detection import TomatoDefectDetector
 
 segmenter = TomatoSegmenter()
 detector = TomatoDefectDetector()

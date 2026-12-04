@@ -34,8 +34,8 @@ percentage of the fruit.
 ```python
 import cv2
 
-from segmentation.src.inference import TomatoSegmenter
-from defect_detection.src.inference import TomatoDefectDetector
+from segmentation import TomatoSegmenter
+from defect_detection import TomatoDefectDetector
 
 image = cv2.imread("tomato.jpg")  # BGR uint8
 

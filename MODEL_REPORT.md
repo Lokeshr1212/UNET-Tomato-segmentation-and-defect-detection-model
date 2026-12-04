@@ -202,7 +202,7 @@ python -m pytest -q
 Result:
 
 ```text
-24 passed, 1 skipped in 47.68s
+25 passed, 1 skipped in 50.36s
 ```
 
 The skip is `test_cuda_loading_and_inference` because `torch.cuda.is_available()`
@@ -211,6 +211,7 @@ result was suppressed.
 
 Coverage includes:
 
+- Package-level exports of both public classes.
 - Checkpoint existence, size, strict state-dict loading and metadata.
 - Parameter/state-dict count and shape equality.
 - Preprocessing tensor shape, dtype and normalisation equations.

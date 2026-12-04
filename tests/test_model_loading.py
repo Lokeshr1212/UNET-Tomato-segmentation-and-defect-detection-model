@@ -24,6 +24,20 @@ def test_defect_checkpoint_exists(repo_root: Path) -> None:
     assert checkpoint.stat().st_size > 1_000_000
 
 
+def test_package_level_exports() -> None:
+    from defect_detection import TomatoDefectDetector
+    from defect_detection.src.inference import (
+        TomatoDefectDetector as SourceDefectDetector,
+    )
+    from segmentation import TomatoSegmenter
+    from segmentation.src.inference import (
+        TomatoSegmenter as SourceSegmenter,
+    )
+
+    assert TomatoSegmenter is SourceSegmenter
+    assert TomatoDefectDetector is SourceDefectDetector
+
+
 def test_segmentation_architecture_matches_checkpoint() -> None:
     from segmentation.src.model import build_model, load_checkpoint
 

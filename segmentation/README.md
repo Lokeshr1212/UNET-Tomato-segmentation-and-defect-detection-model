@@ -77,7 +77,7 @@ The mask has the same height and width as the input image.
 Run from the repository root.
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
+from segmentation import TomatoSegmenter
 
 segmenter = TomatoSegmenter()          # auto CPU/CUDA
 mask = segmenter.predict("tomato.jpg") # (H, W) uint8, {0, 255}

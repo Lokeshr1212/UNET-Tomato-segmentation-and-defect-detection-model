@@ -87,8 +87,8 @@ the defect detector.  This standalone detector makes that mask optional:
 Example with the segmentation model:
 
 ```python
-from segmentation.src.inference import TomatoSegmenter
-from defect_detection.src.inference import TomatoDefectDetector
+from segmentation import TomatoSegmenter
+from defect_detection import TomatoDefectDetector
 
 segmenter = TomatoSegmenter()
 detector = TomatoDefectDetector()
@@ -102,7 +102,7 @@ defect_mask = detector.predict("tomato.jpg", fruit_mask=fruit_mask)
 Run from the repository root.
 
 ```python
-from defect_detection.src.inference import TomatoDefectDetector
+from defect_detection import TomatoDefectDetector
 
 detector = TomatoDefectDetector()          # auto CPU/CUDA
 mask = detector.predict("tomato.jpg")      # (H, W) uint8, {0, 255}
