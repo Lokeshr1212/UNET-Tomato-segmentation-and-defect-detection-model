@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+build/
+dist/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Generated inference outputs
+outputs/
+predictions/
+examples/output/
+visualizations/
+
+# NOTE: model checkpoints are intentionally NOT ignored.
+# segmentation/model/tomato_segmentation.pth
+# defect_detection/model/tomato_defect_unet.pth
